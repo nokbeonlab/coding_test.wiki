@@ -13,7 +13,4 @@ Because nums[0] + nums[3] = 2 + 14 = 16
 return [1, 4].
 
 # Code
-[Repo](https://github.com/nokbeonlab/coding_test/blob/master/src/main/java/TwoSum.java)
-```java
-
-```
+[Repository Path](https://github.com/nokbeonlab/coding_test/blob/master/src/main/java/TwoSum.java)

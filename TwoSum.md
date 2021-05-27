@@ -12,5 +12,3 @@ Given nums = [2, 8, 11, 14], target = 16,
 Because nums[0] + nums[3] = 2 + 14 = 16
 return [1, 4].
 
-# Code
-[Repository Path](https://github.com/nokbeonlab/coding_test/blob/master/src/main/java/TwoSum.java)
